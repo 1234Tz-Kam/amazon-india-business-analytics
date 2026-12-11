@@ -1,0 +1,9 @@
+# Original internship dataset
+Data/
+
+# Power BI files containing embedded data
+*.pbix
+
+# Temporary files
+*.tmp
+~$*
