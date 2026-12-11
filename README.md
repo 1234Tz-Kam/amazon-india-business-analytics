@@ -16,6 +16,14 @@ data-driven decision-making.
 
 
 
+\## Dashboard Preview
+
+
+
+!\[Amazon India Dashboard](Screenshots/dashboard-overview.png)
+
+
+
 \## Business Objectives
 
 
