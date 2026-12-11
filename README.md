@@ -6,9 +6,6 @@ The Amazon India Sales Dashboard is a Business Analytics project developed using
 
 The objective is to analyse Amazon India sales data and present important business information through a clear management dashboard, helping decision-makers understand overall sales, profitability, product performance, order status and business operations.
 
-## Dashboard Preview
-
-![Amazon India Sales Dashboard](Screenshots/dashboard-overview.png)
 
 ## Business Objectives
 
